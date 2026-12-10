@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "bun test"
+    "test": "bun test --parallel=2"
   },
   "devDependencies": {
     "@types/bun": "^1.4.2",
