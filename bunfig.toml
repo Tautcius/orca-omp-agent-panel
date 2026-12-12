@@ -1,0 +1,7 @@
+[test]
+# Bun applies the threshold to EACH file, so floors are the lowest per-file values
+# measured 2026-12-12 (omp-extension ts: lines 91.61%, funcs 90.20%), rounded down.
+# Whole repo: lines 95.81%, funcs 93.71%. Coverage is on here so plain `bun test` (CI) enforces it.
+coverage = true
+coverageReporter = ["text", "lcov"]
+coverageThreshold = { lines = 0.91, functions = 0.90 }
